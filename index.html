@@ -13,7 +13,17 @@
     <link rel="icon" href="img/icon.png" />
     <link rel="preload" href="fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
-    <script src="site.js" defer></script>
+    <script>
+      // The welcome plays once per visit, and never when the device asks for less motion.
+      (function (root) {
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
+        root.classList.add('motion')
+        var seen = location.hash.length > 1
+        try { seen = seen || sessionStorage.getItem('welcomed'); sessionStorage.setItem('welcomed', '1') } catch (e) {}
+        root.classList.add(seen ? 'go' : 'intro')
+      })(document.documentElement)
+    </script>
+    <script src="site.js" defer onerror="document.documentElement.className = ''"></script>
   </head>
   <body>
     <svg width="0" height="0" class="sprite" aria-hidden="true">
@@ -26,6 +36,20 @@
       <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.500v9L12 21l-8-4.500v-9L12 3Zm0 9 8-4.500M12 12v9M12 12 4 7.500" /></symbol>
       <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9Z" /><circle cx="8" cy="8" r="1.300" /></symbol>
     </svg>
+    <div class="welcome" id="welcome">
+      <div class="welcome-bg"></div>
+      <div class="welcome-in">
+        <div class="seed" aria-hidden="true">
+          <div class="grow"><img class="part body" src="img/mark.webp" alt="" /></div>
+          <img class="part leaf-l" src="img/mark.webp" alt="" />
+          <img class="part leaf-r" src="img/mark.webp" alt="" />
+          <i class="shine"></i>
+        </div>
+        <p class="welcome-text"><span class="hi">مرحبًا بك في</span><span class="name"><b>منبت</b> <b>للحلول</b> <b>الرقمية</b></span></p>
+        <img class="word" src="img/wordmark.png" alt="" />
+      </div>
+      <button type="button" class="welcome-skip">تخطّي</button>
+    </div>
     <a class="skip" href="#main">إلى المحتوى</a>
     <header class="top">
       <div class="wrap">
@@ -44,7 +68,7 @@
       <section class="hero">
         <div class="wrap">
           <div class="hero-text">
-            <h1>النت قطع؟<br /><em>البيع مكمّل.</em></h1>
+            <h1><span class="line"><span>النت قطع؟</span></span> <span class="line"><em>البيع مكمّل.</em></span></h1>
             <p class="lead">برنامج كاشير عربي لويندوز. الفواتير والمخزون والورديات محفوظة على جهازك، وتتابع محلك وكل فروعك من تلفونك.</p>
             <div class="actions">
               <a class="btn" href="https://github.com/AhmedHanyOnly/manbit-pos/releases/download/v1.0.26/POS-Setup-1.0.26.exe"><svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>حمّل البرنامج لويندوز</a>
@@ -65,7 +89,13 @@
               </div>
             </div>
           </div>
-          <img class="screen" src="img/market.webp" width="1600" height="1000" alt="شاشة البيع: أصناف السوبر ماركت على اليمين والفاتورة الحالية بإجمالي 205 جنيه على الشمال" />
+          <div class="scene">
+            <div class="tilt">
+              <img class="screen" src="img/market.webp" width="1600" height="1000" alt="شاشة البيع: أصناف السوبر ماركت على اليمين والفاتورة الحالية بإجمالي 205 جنيه على الشمال" />
+              <p class="net" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M2.500 9a14 14 0 0 1 19 0M5.800 12.500a9 9 0 0 1 12.400 0M9 16a4.500 4.500 0 0 1 6 0M12 19.500v.1" /><path class="cut" d="M4 3l16 18" /></svg><span class="on">متصل</span><span class="off">النت قطع</span></p>
+              <div class="till" aria-hidden="true"><i class="slot"></i><div class="feed"><div class="bill"><p><b>ماركت النور</b></p><ul><li><span>أرز مصري 1 كجم</span><span>34.00</span></li><li><span>توست أبيض</span><span>28.00</span></li><li><span>جبنة بيضاء 500 جم</span><span>55.00</span></li><li><span>عصير مانجو 1 لتر</span><span>42.00</span></li><li><span>لبن كامل الدسم 1 لتر</span><span>46.00</span></li></ul><p class="sum"><b>الإجمالي</b><b>205.00 ج.م</b></p></div></div></div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -100,7 +130,7 @@
             <p class="sub">كل بند هنا موجود في البرنامج، وتشغّل منه اللي تحتاجه.</p>
             <img src="img/kitchen.webp" width="1200" height="750" loading="lazy" alt="شاشة المطبخ وعليها الطلبات" />
           </div>
-          <div class="receipt">
+          <div class="printer"><i class="slot" aria-hidden="true"></i><div class="feed"><div class="receipt">
             <p class="receipt-top"><strong>منبت كاشير</strong><span>المميزات</span></p>
             <dl>
               <div><dt>البيع</dt><dd>بحث أو باركود، خصم، تعليق الفاتورة والرجوع لها، وطباعة على طابعة الإيصالات</dd></div>
@@ -114,7 +144,7 @@
               <div><dt>النسخ الاحتياطي</dt><dd>نسخة من بياناتك تقدر ترجع لها</dd></div>
             </dl>
             <p class="receipt-total"><span>محتاج إنترنت للبيع؟</span><strong>لأ</strong></p>
-          </div>
+          </div></div></div>
         </div>
       </section>
 
@@ -123,6 +153,11 @@
           <div>
             <h2>كل فروعك في إيدك</h2>
             <p class="lead">افتح صفحة المتابعة من تلفونك وشوف إجمالي الفروع، أو ادخل على فرع واحد بتفاصيله.</p>
+            <dl class="sums">
+              <div><dt>الفرع الرئيسي</dt><dd data-count="19237.30">19,237.30</dd></div>
+              <div><dt>فرع المعادي</dt><dd data-count="18799.00">18,799.00</dd></div>
+              <div class="all"><dt>مبيعات الفرعين اليوم، مثال</dt><dd><span data-count="38036.30">38,036.30</span> ج.م</dd></div>
+            </dl>
             <ul class="ticks">
               <li>مبيعات وأرباح اليوم والشهر، لكل فرع وللكل</li>
               <li>الفواتير الملغاة والمرتجعات وورديات الموظفين</li>
