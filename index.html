@@ -19,7 +19,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="img/icon.png" />
     <link rel="preload" href="fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="style.css?v=cbfa476e" />
+    <link rel="stylesheet" href="style.css?v=e7382607" />
     <script>
       // The welcome plays once per visit, and never when the device asks for less motion.
       (function (root) {
@@ -65,6 +65,7 @@
           <a href="#shops">نوع محلك</a>
           <a href="#features">المميزات</a>
           <a href="#owner">الفروع والمتابعة</a>
+          <a href="#plans">الباقات</a>
           <a href="#install">التثبيت</a>
         </nav>
         <a class="btn small" href="#download">تحميل</a>
@@ -78,11 +79,11 @@
             <h1><span class="line"><span>النت قطع؟</span></span> <span class="line"><em>البيع مكمّل.</em></span></h1>
             <p class="lead">برنامج كاشير عربي لويندوز. الفواتير والمخزون والورديات محفوظة على جهازك، وتتابع محلك وكل فروعك من تلفونك.</p>
             <div class="actions">
-              <a class="btn" href="https://github.com/AhmedHanyOnly/manbit-pos/releases/download/v1.0.27/POS-Setup-1.0.27.exe"><svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>حمّل البرنامج لويندوز</a>
+              <a class="btn" href="https://github.com/AhmedHanyOnly/manbit-pos/releases/download/v1.0.28/POS-Setup-1.0.28.exe"><svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>حمّل البرنامج لويندوز</a>
               <a class="link" href="#video">شوف بيعة كاملة</a>
             </div>
             <ul class="meta">
-              <li><svg class="icon" aria-hidden="true"><use href="#i-tag" /></svg>إصدار 1.0.27</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-tag" /></svg>إصدار 1.0.28</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-box" /></svg>110 ميجابايت</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-win" /></svg>ويندوز 10 و11 (64 بت)</li>
             </ul>
@@ -117,7 +118,7 @@
       <section id="shops" class="shops">
         <div class="wrap">
           <h2>بيتظبط على نوع محلك</h2>
-          <p class="sub">تختار النشاط أول مرة، فتظهر الشاشات اللي تحتاجها بس. وتقدر تشغّل أو توقف أي جزء بعد كده.</p>
+          <p class="sub">تختار النشاط أول مرة، فتظهر الشاشات اللي تحتاجها بس. وتقدر تشغّل أو توقف أي جزء في باقتك بعد كده.</p>
           <div class="tabs" role="tablist" aria-label="نوع المحل">
             <button role="tab" id="tab-market" aria-controls="panel" aria-selected="true">سوبر ماركت</button>
             <button role="tab" id="tab-rest" aria-controls="panel" aria-selected="false" tabindex="-1">مطعم</button>
@@ -142,7 +143,7 @@
         <div class="wrap">
           <div class="features-head">
             <h2>كل ده في فاتورة واحدة</h2>
-            <p class="sub">كل بند هنا موجود في البرنامج، وتشغّل منه اللي تحتاجه.</p>
+            <p class="sub">كل بند هنا موجود في البرنامج، وتشغّل منه اللي تحتاجه حسب باقتك.</p>
             <img src="img/kitchen.webp" width="1200" height="750" loading="lazy" alt="شاشة المطبخ وعليها الطلبات" />
           </div>
           <div class="printer"><i class="slot" aria-hidden="true"></i><div class="feed"><div class="receipt">
@@ -179,12 +180,30 @@
               <li>رصيد أي صنف في كل فرع، والنواقص والصلاحية</li>
               <li>إجمالي ديون العملاء</li>
             </ul>
-            <p class="fine">المتابعة اختيارية وللمشاهدة فقط، وتحتاج إنترنت على جهاز المحل. لا يُرسل أي شيء قبل ما تشغّلها بنفسك.</p>
+            <p class="fine">المتابعة وربط الفروع في الباقة الكاملة أو كإضافة. اختيارية وللمشاهدة فقط، وتحتاج إنترنت على جهاز المحل. لا يُرسل أي شيء قبل ما تشغّلها بنفسك.</p>
           </div>
           <div class="phones">
             <img src="img/branches.webp" width="780" height="1600" loading="lazy" alt="صفحة المتابعة: إجمالي مبيعات فرعين، وتحته مبيعات كل فرع" />
             <img src="img/stock.webp" width="780" height="1600" loading="lazy" alt="صفحة المتابعة: رصيد صنف في كل فرع" />
           </div>
+        </div>
+      </section>
+
+      <section id="plans" class="plans">
+        <div class="wrap">
+          <h2>ادفع في اللي محلك يحتاجه</h2>
+          <p class="sub">كل باقة فيها الكاشير كامل. الفرق في المميزات اللي فوقه، ولو احتجت ميزة بعدين تضيفها بمفتاح جديد وبياناتك زي ما هي.</p>
+          <div class="base">
+            <h3>في كل الباقات</h3>
+            <ul><li>بيع بالباركود أو البحث</li><li>أكثر من طريقة دفع</li><li>خصم وضريبة وتعليق فاتورة</li><li>المرتجعات</li><li>الخزينة والورديات</li><li>المصروفات</li><li>صلاحيات الموظفين</li><li>التقارير</li><li>ملصقات الأسعار</li><li>النسخ الاحتياطي</li></ul>
+          </div>
+          <div class="plan-row">
+            <article><h3>الأساسية</h3><p>محل بيبيع ويطبع ويقفل ورديته</p><ul><li class="none">الكاشير الكامل من غير إضافات</li></ul><a class="ask" href="https://wa.me/201069441618?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B3%D8%B9%D8%B1%20%D8%A8%D8%A7%D9%82%D8%A9%20%C2%AB%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9%C2%BB%20%D9%81%D9%8A%20%D9%85%D9%86%D8%A8%D8%AA%20%D9%83%D8%A7%D8%B4%D9%8A%D8%B1." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa" /></svg>اسأل عن السعر</a></article>
+            <article><h3>كافيه ومطعم</h3><p>كافيه أو مطعم فيه طاولات ومطبخ</p><ul><li>الطاولات والحساب المفتوح</li><li>شاشة وطباعة المطبخ</li><li>الأحجام والألوان</li></ul><a class="ask" href="https://wa.me/201069441618?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B3%D8%B9%D8%B1%20%D8%A8%D8%A7%D9%82%D8%A9%20%C2%AB%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%88%D9%85%D8%B7%D8%B9%D9%85%C2%BB%20%D9%81%D9%8A%20%D9%85%D9%86%D8%A8%D8%AA%20%D9%83%D8%A7%D8%B4%D9%8A%D8%B1." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa" /></svg>اسأل عن السعر</a></article>
+            <article><h3>ماركت</h3><p>سوبر ماركت أو بقالة بمخزون وموردين</p><ul><li>المخزون والتنبيه بالنواقص</li><li>الموردين والمشتريات</li><li>البيع الآجل وحسابات العملاء</li><li>الميزان والبيع بالوزن</li><li>تواريخ الصلاحية</li><li>الأحجام والألوان</li></ul><a class="ask" href="https://wa.me/201069441618?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B3%D8%B9%D8%B1%20%D8%A8%D8%A7%D9%82%D8%A9%20%C2%AB%D9%85%D8%A7%D8%B1%D9%83%D8%AA%C2%BB%20%D9%81%D9%8A%20%D9%85%D9%86%D8%A8%D8%AA%20%D9%83%D8%A7%D8%B4%D9%8A%D8%B1." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa" /></svg>اسأل عن السعر</a></article>
+            <article class="all"><h3>الكاملة</h3><p>كل المميزات مفتوحة، للمحل الكبير أو الفروع</p><ul><li>كل مميزات الباقات التانية</li><li>الوصفات وخصم الخامات</li><li>نقاط العملاء</li><li>أكثر من مخزن</li><li>شاشة العميل</li><li>المتابعة من التلفون</li><li>ربط الفروع</li></ul><a class="ask" href="https://wa.me/201069441618?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B3%D8%B9%D8%B1%20%D8%A8%D8%A7%D9%82%D8%A9%20%C2%AB%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9%C2%BB%20%D9%81%D9%8A%20%D9%85%D9%86%D8%A8%D8%AA%20%D9%83%D8%A7%D8%B4%D9%8A%D8%B1." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa" /></svg>اسأل عن السعر</a></article>
+          </div>
+          <p class="addons"><b>إضافات تطلبها لوحدها على أي باقة:</b> الوصفات وخصم الخامات، نقاط العملاء، أكثر من مخزن، شاشة العميل، المتابعة من التلفون، ربط الفروع. وكمان أي ميزة من باقة تانية.</p>
         </div>
       </section>
 
@@ -204,6 +223,7 @@
           <h2>أسئلة بتتكرر</h2>
           <details><summary>بياناتي بتتحفظ فين؟</summary><p>على جهازك. ولو شغّلت المتابعة من التلفون، تتحفظ كمان نسخة للمشاهدة على الإنترنت، وتقدر توقفها وتمسحها في أي وقت.</p></details>
           <details><summary>أقدر أجرّبه قبل ما أشتري؟</summary><p>التحميل والتجربة مجانًا. تشغيل البرنامج يحتاج مفتاحًا لجهازك: اطلب مفتاح التجربة الأول، ولو عجبك تاخد مفتاح الترخيص.</p></details>
+          <details><summary>أقدر أغيّر الباقة بعدين؟</summary><p>أيوه. ابعت لنا الميزة اللي محتاجها، ونبعت لك مفتاحًا جديدًا تكتبه في البرنامج فتفتح، حتى من غير إنترنت. بياناتك تفضل زي ما هي.</p></details>
           <details><summary>ينفع لأكثر من فرع؟</summary><p>أيوه. كل فرع يشتغل لوحده بترخيصه حتى من غير إنترنت، وصاحب الفروع يشوفها كلها معًا من تلفونه. الأصناف والأسعار تتسجل في كل فرع لوحده.</p></details>
           <details><summary>يعمل على الماك أو التلفون؟</summary><p>برنامج الكاشير لويندوز 10 و11 فقط. صفحة المتابعة تفتح من أي تلفون.</p></details>
         </div>
@@ -214,12 +234,12 @@
           <img src="img/lockup.webp" width="480" height="517" loading="lazy" alt="منبت MANBIT" />
           <div>
             <h2>جاهز تجرّبه في محلك؟</h2>
-            <a class="btn" href="https://github.com/AhmedHanyOnly/manbit-pos/releases/download/v1.0.27/POS-Setup-1.0.27.exe"><svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>حمّل الإصدار 1.0.27</a>
+            <a class="btn" href="https://github.com/AhmedHanyOnly/manbit-pos/releases/download/v1.0.28/POS-Setup-1.0.28.exe"><svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>حمّل الإصدار 1.0.28</a>
             <ul class="meta">
               <li><svg class="icon" aria-hidden="true"><use href="#i-box" /></svg>110 ميجابايت</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-win" /></svg>ويندوز 10 و11 (64 بت)</li>
             </ul>
-            <details class="hash"><summary>للتأكد من سلامة الملف</summary><p>بصمة SHA-256:</p><code dir="ltr">e954484f32a89d7feceee007edb33ee263eb87ced5320f20ddec84a37786e3b9</code></details>
+            <details class="hash"><summary>للتأكد من سلامة الملف</summary><p>بصمة SHA-256:</p><code dir="ltr">0ad34c51d339b8bb29845702452bf90de1f987622b79e1e99a88c34339512d67</code></details>
             <div class="trial">
               <h3 class="trial-title"><svg class="icon" aria-hidden="true"><use href="#i-key" /></svg>جرّبه مجانًا</h3>
               <p>حمّل البرنامج، وابعت لنا كود الجهاز اللي يظهر لك، ونبعت لك مفتاح التجربة.</p>
