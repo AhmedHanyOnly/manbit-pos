@@ -84,6 +84,9 @@ section { padding-block: 80px; }
 .bill li { padding-block: 2px; }
 .bill .sum { font-size: 16px; }
 
+.watch { background: #fff; }
+.watch video { display: block; width: 100%; height: auto; margin-top: 32px; border-radius: 16px; background: var(--navy); box-shadow: 0 24px 64px #0d1b2a33; }
+
 .tabs { display: flex; gap: 8px; margin-top: 32px; overflow-x: auto; padding: 4px; margin-inline: -4px; }
 .tabs button { font: inherit; font-weight: 600; white-space: nowrap; min-height: 48px; padding: 4px 24px; border-radius: 12px; border: 1px solid var(--line); background: #fff; color: inherit; cursor: pointer; transition: border-color .2s, background-color .2s; }
 .tabs button:hover { border-color: var(--gold); }
