@@ -85,6 +85,7 @@ section { padding-block: 80px; }
 .bill .sum { font-size: 16px; }
 
 .watch { background: #fff; }
+.watch h3 { margin-top: 64px; font-size: 24px; }
 .watch video { display: block; width: 100%; height: auto; margin-top: 32px; border-radius: 16px; background: var(--navy); box-shadow: 0 24px 64px #0d1b2a33; }
 
 /* plans */
